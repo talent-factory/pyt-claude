@@ -1,0 +1,11 @@
+[project]
+name = "pyt-claude"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.1"
+dependencies = [
+    "anthropic>=0.72.1",
+    "python-dotenv>=1.2.1",
+    "pypdf>=5.1.0",
+]
